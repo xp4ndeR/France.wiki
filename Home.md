@@ -1,11 +1,11 @@
 **NB: A ce stade toutes autres pages sont rédigées par ChatGPT et brute**
 
-## DEHORS!
+## Ca dégage!
 1. [1% Artistique](https://www.culture.gouv.fr/Thematiques/arts-plastiques/Commande-artistique/Le-1-artistique) : Les Collectivités peuvent choisir elle même
 2. [Pass-Culture](https://github.com/xp4ndeR/France/wiki/Pass-Culture) : J'aime les mangas mais quand même
 3. [Indexation des retraites sur l'inflation](https://github.com/xp4ndeR/France/wiki/Retraites-&-Inflation) : économie massive, pouvoir d'achat des actifs
 4. [Indexation du SMIC sur l'inflation](https://github.com/xp4ndeR/France/wiki/Désindexation-du-SMIC-sur-l'inflation) : Fin progressive de la trappe a bas salaire
-5. [Demande de Pseudo‐science](https://github.com/xp4ndeR/France/wiki/Pseudo‐science)
+5. [Demande de Pseudo‐science](https://github.com/xp4ndeR/France/wiki/Pseudo‐science) : La Géobiologie ca dégage
 6. [Ostéopathie](https://github.com/xp4ndeR/France/wiki/Ostéopathie) : Fin de la récrée
 7. [Aides à l'agriculture biologiques](https://github.com/xp4ndeR/France/wiki/Agriculture-biologiques)
 8. [Agence Environnementale](https://github.com/xp4ndeR/France/wiki/Agence-Environnementale) 
