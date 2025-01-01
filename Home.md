@@ -24,7 +24,4 @@
 2. [Introduction d'une part de capitalisation pour les retraites](https://github.com/xp4ndeR/France/wiki/Capitalisation-pour-les-retraites) : Modèle danois
 
 ## Politique étrangère
-1. [Alignement des droits des Algériens](https://github.com/xp4ndeR/France/wiki/Alignement-des-droits-des-Algériens)
-2. [Double nationalité avec pays hostile](https://github.com/xp4ndeR/France/wiki/Double-nationalité-avec-pays-hostile) (liste de pays à compléter)
-3. [Droit du sol ‐ (Commores et pays hostiles)](https://github.com/xp4ndeR/France/wiki/Droit-du-sol-‐-(Commores--et-pays-hostiles))
-4. [Regroupement familial](https://github.com/xp4ndeR/France/wiki/Regroupement-familial) : Modèle Danois
+1. [Regroupement familial](https://github.com/xp4ndeR/France/wiki/Regroupement-familial) : Modèle Danois
