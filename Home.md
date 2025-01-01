@@ -22,7 +22,8 @@
 
 1. [Le DPE](https://github.com/xp4ndeR/France/wiki/DPE) :  Fourni en valeur et percentile. Valeur informative mais non contraignant (ici pour acceptabilité avec les consciences écologiques)
 2. [Introduction d'une part de capitalisation pour les retraites](https://github.com/xp4ndeR/France/wiki/Capitalisation-pour-les-retraites) : Modèle danois
-##Politique étrangère
+
+## Politique étrangère
 1. [Alignement des droits des Algériens](https://github.com/xp4ndeR/France/wiki/Alignement-des-droits-des-Algériens)
 2. [Double nationalité avec pays hostile](https://github.com/xp4ndeR/France/wiki/Double-nationalité-avec-pays-hostile) (liste de pays à compléter)
 3. [Droit du sol ‐ (Commores et pays hostiles)](https://github.com/xp4ndeR/France/wiki/Droit-du-sol-‐-(Commores--et-pays-hostiles))
