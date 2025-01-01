@@ -45,4 +45,9 @@ Le présent décret entre en vigueur simultanément avec la loi portant abrogati
 - Réduire les flux migratoires familiaux tout en continuant de respecter les engagements humanitaires de la France pour les réfugiés et les personnes nécessitant une protection particulière.
 - Réorienter les ressources initialement allouées au regroupement familial pour les investir dans des programmes d’intégration pour les étrangers déjà présents en France, afin d'améliorer leur participation à la vie sociale, économique et culturelle.
 
-### Di
+### Dispositions transitoires
+- Les demandes de regroupement familial en cours seront traitées selon la législation précédente, mais aucune nouvelle demande ne pourra être déposée après l'adoption de la loi.
+- Les bénéficiaires des demandes de regroupement familial antérieures à la promulgation de la loi continueront à bénéficier de leur statut, sous réserve de respecter les conditions légales en vigueur.
+
+### Encadrement administratif
+- Le Ministère de l'Intérieur et le Ministère des Affaires étrangères mettront en œuvre les mesures de suppression des démarches administratives liées au regroupement familial. Un suivi des flux migratoires sera réalisé pour garantir la bonne application de la loi et la régulation des entrées sur le territoire français.
