@@ -11,6 +11,6 @@ DEHORS direct
 DEHORS Indirect (car plus d'avantage)
 1. Les tickets restaurants  (ici pour acceptabilité)
 
-ON CASSE TOUT
+ON (QUASI) CASSE TOUT
 
-
+1. DPE :  Fourni en valeur et percentile. Valeur informative mais non contraignant   (ici pour acceptabilité)
