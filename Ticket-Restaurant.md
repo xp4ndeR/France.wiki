@@ -28,3 +28,17 @@ Le décret n° 67-1165 du 22 décembre 1967 relatif aux modalités d'utilisation
 
 ### Article 4 – Plafond et contrôle des avantages liés à la restauration
 Un décret en Conseil d’État fixe les modalités de déclaration et de contrôle des contributions versées par les employeurs au titre de l’alimentation des salariés, qu’il s’agisse de paniers-repas ou d’autres dispositifs.
+
+***
+
+### Article 5 – Entrée en vigueur
+Les dispositions de la présente loi entrent en vigueur au 1er janvier 2026, afin de permettre aux entreprises d’adapter leurs dispositifs de financement de la restauration des salariés.
+
+
+***
+
+Ce texte vise à :
+
+1. Uniformiser les avantages fiscaux et sociaux liés aux titres-restaurants et paniers-repas.
+2. Supprimer les avantages spécifiques des titres-restaurants pour éviter une concurrence inéquitable avec d'autres formes de soutien à la restauration.
+3. Simplifier le cadre juridique pour les employeurs tout en laissant une souplesse dans le choix des dispositifs de restauration.
