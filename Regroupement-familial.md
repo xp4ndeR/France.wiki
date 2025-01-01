@@ -1,53 +1,68 @@
-# Proposition de loi et décret abrogeant le regroupement familial
+# Proposition de loi et décret relatif à l'abrogation du regroupement familial à la française et son remplacement par le modèle danois
 
-## Proposition de loi abrogeant le regroupement familial
+## Proposition de loi visant à abroger le regroupement familial en France et à instaurer un modèle basé sur les critères danois
 
-### **Article 1 – Abrogation du droit au regroupement familial**
-L'article **L. 431-1** du Code de l'entrée et du séjour des étrangers et du droit d'asile est abrogé. La possibilité de permettre à un étranger de faire venir sa famille en France, en vertu du droit au regroupement familial, est supprimée.
+### **Article 1 – Abrogation du dispositif actuel de regroupement familial**
+Les articles **L. 411-1 à L. 411-8** du Code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA) sont abrogés. Les règles régissant le regroupement familial à la française, qui permettent à un ressortissant étranger vivant en France de faire venir sa famille sous certaines conditions, sont modifiées.
 
-### **Article 2 – Suppression des dispositions relatives au regroupement familial**
-Les articles **L. 431-2** à **L. 431-6** du Code de l'entrée et du séjour des étrangers et du droit d'asile, ainsi que tous les textes législatifs et réglementaires relatifs au regroupement familial, sont abrogés. Cela inclut les dispositions sur la demande de regroupement familial, les conditions de séjour, et les critères d'admissibilité pour les membres de la famille souhaitant rejoindre un citoyen ou résident étranger en France.
+### **Article 2 – Instauration du modèle de regroupement familial à la danoise**
+Le modèle danois de regroupement familial est adopté, prévoyant les conditions suivantes pour la réunification familiale :
 
-### **Article 3 – Réduction des critères d'admissibilité pour les membres de la famille**
-Les critères permettant à un membre de la famille d'un étranger résidant légalement en France de venir sur le territoire sont révisés. Seules les situations spécifiques, telles que les besoins humanitaires, seront prises en compte pour les demandes de visas et d'autorisation de séjour en France.
+1. **Exigence de revenus minimaux et stables :** Le demandeur de regroupement familial devra justifier d'un revenu minimum, supérieur au seuil de pauvreté, et d'une stabilité de son emploi ou de ses ressources financières pour une période minimale de deux ans.
+2. **Condition de logement décent :** Le demandeur doit prouver qu'il dispose d'un logement adéquat et stable, répondant à des critères précis de surface et de confort définis par décret.
+3. **Test linguistique et d'intégration pour les membres de la famille :** Les membres de la famille, y compris les enfants, devront satisfaire à un test de langue et de culture française afin de garantir leur capacité à s'intégrer sur le territoire français.
+4. **Absence de recours à l'aide sociale :** Le demandeur de regroupement familial ne doit pas avoir eu recours à l'aide sociale pendant une période minimale de deux ans avant la demande.
+5. **Limitation du nombre de membres pouvant être regroupés :** Le nombre de personnes pouvant être incluses dans une demande de regroupement familial sera limité à un conjoint, des enfants de moins de 18 ans et, dans des situations exceptionnelles, des ascendants directs dans le cadre de soins à fournir.
 
-### **Article 4 – Réallocation des ressources liées au regroupement familial**
-Les ressources précédemment allouées à la gestion des demandes de regroupement familial seront redéployées vers des programmes d’intégration sociale et professionnelle des étrangers déjà présents sur le territoire français.
+### **Article 3 – Exclusion de certains pays du regroupement familial**
+Les ressortissants de pays dont les relations diplomatiques avec la France sont tendues ou qui sont classés comme ayant des pratiques incompatibles avec les valeurs républicaines de la France seront soumis à des conditions de regroupement familial encore plus strictes, et pourront être totalement exclus du dispositif dans certains cas.
 
-### **Article 5 – Entrée en vigueur**
-La présente loi entre en vigueur le **1er janvier de l'année suivant sa promulgation**. Les demandes en cours de regroupement familial seront traitées selon les règles précédemment en vigueur, mais aucune nouvelle demande ne sera acceptée après la date de promulgation de la loi.
+### **Article 4 – Renforcement des contrôles**
+Les autorités françaises renforceront les contrôles administratifs et sociaux pour s'assurer de la conformité des demandes de regroupement familial aux conditions prévues par cette loi. Les autorités pourront demander des vérifications sur les conditions de vie et de logement avant de permettre l'entrée des membres de la famille.
+
+### **Article 5 – Création d’une commission d’évaluation**
+Une commission d’évaluation sera créée pour analyser l’impact de ce modèle sur l’intégration des familles réunies et sur le système social français. Cette commission sera chargée de faire des recommandations sur les améliorations possibles et d’assurer le suivi de l'application des conditions du regroupement familial.
+
+### **Article 6 – Entrée en vigueur**
+La présente loi entre en vigueur le **1er janvier de l'année suivant sa promulgation**. Les demandes de regroupement familial présentées avant cette date continueront d’être traitées selon les règles en vigueur avant l'adoption de cette loi.
 
 ---
 
-## Décret d'application relatif à l'abrogation du regroupement familial
+## Décret d'application relatif au remplacement du modèle de regroupement familial à la française par le modèle danois
 
-### **Article 1 – Suppression des démarches administratives liées au regroupement familial**
-Les démarches administratives et les processus associés au regroupement familial, tels que les demandes de visa pour les membres de la famille, sont supprimés. Le Ministère de l'Intérieur met en place des dispositifs permettant de simplifier les procédures liées à l'entrée sur le territoire pour les étrangers, tout en prenant en compte des critères de sécurité et de régularité.
+### **Article 1 – Mise en place des critères de revenus minimaux et de logement**
+Le Ministère de l'Intérieur, en collaboration avec le Ministère de l'Économie, publiera un décret détaillant les critères de revenus minimaux et de logement décents requis pour le regroupement familial. Ce décret précisera notamment le seuil de revenus et les caractéristiques minimales du logement (superficie, équipements, etc.).
 
-### **Article 2 – Révision des accords bilatéraux en matière de migration**
-Les accords bilatéraux relatifs à l'immigration et au regroupement familial sont réévalués en fonction de la nouvelle législation. Les nouvelles normes relatives aux flux migratoires, à l'accueil des réfugiés et à la régulation de la migration familiale sont intégrées dans les négociations avec les pays d'origine des migrants.
+### **Article 2 – Organisation des tests linguistiques et d’intégration**
+Le Ministère de l'Éducation Nationale mettra en place des tests linguistiques et culturels pour les membres de la famille des demandeurs, avec des niveaux de langue français définis par décret. Le test portera sur la compréhension du français écrit et oral, ainsi que sur des aspects fondamentaux de la culture et des valeurs républicaines françaises.
 
-### **Article 3 – Soutien à l'intégration des étrangers déjà présents**
-Les fonds auparavant consacrés au regroupement familial seront affectés à des projets de soutien à l'intégration des étrangers déjà présents sur le territoire français, notamment dans les domaines du logement, de la santé, de l'éducation et de la formation professionnelle.
+### **Article 3 – Contrôles des conditions sociales et de vie**
+Les services compétents procéderont à des vérifications approfondies des conditions sociales et économiques du demandeur, incluant des visites à domicile et des enquêtes sur les ressources et l’intégration préalable de la personne en France. Le recours aux aides sociales ou à des logements d’urgence pourra constituer un motif de rejet de la demande.
 
-### **Article 4 – Suivi des demandeurs de séjour**
-Les dispositifs de suivi des demandeurs de séjour seront renforcés pour garantir que l’entrée et le séjour des étrangers se déroulent dans le respect de la législation en vigueur, tout en préservant l'intégrité des procédures d'asile et des demandes liées à des raisons humanitaires.
+### **Article 4 – Exclusion de certains pays du regroupement familial**
+Le Ministère des Affaires Étrangères publiera annuellement une liste de pays dont les ressortissants seront soumis à des restrictions ou exclus du dispositif de regroupement familial en fonction des critères diplomatiques, économiques et de sécurité nationale.
 
-### **Article 5 – Entrée en vigueur**
-Le présent décret entre en vigueur simultanément avec la loi portant abrogation du regroupement familial.
+### **Article 5 – Contrôle des abus et recours**
+Les autorités françaises disposeront de moyens renforcés pour détecter les abus dans les demandes de regroupement familial. Un mécanisme de recours sera mis en place pour les personnes dont la demande est rejetée, permettant à un tribunal administratif d'examiner la décision.
+
+### **Article 6 – Entrée en vigueur**
+Le présent décret entre en vigueur en même temps que la loi sur la réforme du regroupement familial.
 
 ---
 
 ## Explications
 
-### Objectifs
-- Abroger le droit au regroupement familial en France pour mettre fin à la possibilité pour les étrangers résidant sur le territoire de faire venir leur famille.
-- Réduire les flux migratoires familiaux tout en continuant de respecter les engagements humanitaires de la France pour les réfugiés et les personnes nécessitant une protection particulière.
-- Réorienter les ressources initialement allouées au regroupement familial pour les investir dans des programmes d’intégration pour les étrangers déjà présents en France, afin d'améliorer leur participation à la vie sociale, économique et culturelle.
+### Objectifs de la réforme
+Cette réforme vise à rendre le regroupement familial plus sélectif et mieux adapté aux réalités économiques et sociales actuelles de la France. En inspirant le modèle danois, le gouvernement souhaite garantir que les familles réunies respectent les exigences minimales pour s'intégrer correctement dans la société française, en évitant une pression excessive sur les ressources publiques.
+
+### Justifications
+1. **Renforcement de l'intégration :** L'adoption du modèle danois impose des critères stricts pour garantir que les familles qui viennent s'installer en France sont aptes à s'intégrer efficacement, en particulier en matière de langue et de culture.
+2. **Protection des ressources publiques :** En limitant le regroupement familial aux cas où les demandeurs ont un revenu stable et suffisant, ainsi qu’un logement décent, cette réforme vise à éviter la mise sous tension des systèmes sociaux et sanitaires français.
+3. **Rationalisation des flux migratoires :** Cette loi vise à rendre les flux migratoires plus maîtrisés et plus transparents, en prenant en compte les priorités nationales tout en assurant le respect des droits des familles.
 
 ### Dispositions transitoires
-- Les demandes de regroupement familial en cours seront traitées selon la législation précédente, mais aucune nouvelle demande ne pourra être déposée après l'adoption de la loi.
-- Les bénéficiaires des demandes de regroupement familial antérieures à la promulgation de la loi continueront à bénéficier de leur statut, sous réserve de respecter les conditions légales en vigueur.
+Les demandes de regroupement familial déjà en cours, ou déposées avant l'adoption de la nouvelle loi, seront traitées selon les règles précédentes. Les demandeurs devront s'adapter aux nouvelles conditions de cette législation après l'entrée en vigueur de la loi, qui interviendra un an après sa promulgation.
 
-### Encadrement administratif
-- Le Ministère de l'Intérieur et le Ministère des Affaires étrangères mettront en œuvre les mesures de suppression des démarches administratives liées au regroupement familial. Un suivi des flux migratoires sera réalisé pour garantir la bonne application de la loi et la régulation des entrées sur le territoire français.
+---
+
+Cette proposition de loi et le décret d’application visent à moderniser le système du regroupement familial en France en l'adaptant à un modèle plus strict et plus orienté vers l'intégration durable des familles, tout en équilibrant les exigences sociales et économiques.
