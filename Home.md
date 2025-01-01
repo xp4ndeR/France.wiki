@@ -13,7 +13,7 @@
 10. [Cure Thermale](https://github.com/xp4ndeR/France/wiki/Cure-Thermale)
 11. [Logement sociale](https://github.com/xp4ndeR/France/wiki/Logement-sociale)
 12. [L'encadrement des loyers](https://github.com/xp4ndeR/France/wiki/L'encadrement-des-loyers)
-
+13. [Copie privée SSD & HDD](https://github.com/xp4ndeR/France/wiki/Copie-privée-SSD-&-HDD)
 
 ## DEHORS Indirect (car plus d'avantage)
 1. [Les tickets restaurants](https://github.com/xp4ndeR/France/wiki/Ticket-Restaurant) : ici pour acceptabilité, on vire l'avantage fiscale par rapport au panier repas donc soit Eden red & co innovent soit ils disparaissent.
